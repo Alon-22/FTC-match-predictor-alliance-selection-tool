@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "label": "Tournament 1",
+    "season": 2025,
+    "event_code": "FTCCMP1ROSS",
+    "loaded": true
+  },
+  {
+    "id": 2,
+    "label": "Tournament 2",
+    "season": 2025,
+    "event_code": "FPECCNSCIE",
+    "loaded": true
+  },
+  {
+    "id": 3,
+    "label": "Tournament 3",
+    "season": 2024,
+    "event_code": "FPECCNTECH",
+    "loaded": true
+  }
+]
